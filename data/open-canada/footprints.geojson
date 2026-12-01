@@ -14314,60 +14314,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200329T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200329T0600",
-        "title": "20200329T0600",
-        "datetime": "2020-03-29T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200329T0600/20200329T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200329T1330",
       "geometry": {
         "coordinates": [
@@ -14465,60 +14411,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200330T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200330T0600",
-        "title": "20200330T0600",
-        "datetime": "2020-03-30T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200330T0600/20200330T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -14962,60 +14854,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200402T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200402T0600",
-        "title": "20200402T0600",
-        "datetime": "2020-04-02T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200402T0600/20200402T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200402T1330",
       "geometry": {
         "coordinates": [
@@ -15113,60 +14951,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200403T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200403T0600",
-        "title": "20200403T0600",
-        "datetime": "2020-04-03T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200403T0600/20200403T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -16247,60 +16031,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200410T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200410T0600",
-        "title": "20200410T0600",
-        "datetime": "2020-04-10T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200410T0600/20200410T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -17716,60 +17446,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200419T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200419T0600",
-        "title": "20200419T0600",
-        "datetime": "2020-04-19T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200419T0600/20200419T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200419T1330",
       "geometry": {
         "coordinates": [
@@ -18040,60 +17716,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200421T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200421T0600",
-        "title": "20200421T0600",
-        "datetime": "2020-04-21T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200421T0600/20200421T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200421T1330",
       "geometry": {
         "coordinates": [
@@ -18191,60 +17813,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200422T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200422T0600",
-        "title": "20200422T0600",
-        "datetime": "2020-04-22T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200422T0600/20200422T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -18364,60 +17932,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200423T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200423T0600",
-        "title": "20200423T0600",
-        "datetime": "2020-04-23T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200423T0600/20200423T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200423T1330",
       "geometry": {
         "coordinates": [
@@ -18515,60 +18029,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200424T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200424T0600",
-        "title": "20200424T0600",
-        "datetime": "2020-04-24T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200424T0600/20200424T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -19498,60 +18958,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200430T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200430T0600",
-        "title": "20200430T0600",
-        "datetime": "2020-04-30T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200430T0600/20200430T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200430T1330",
       "geometry": {
         "coordinates": [
@@ -20308,60 +19714,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200505T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200505T0600",
-        "title": "20200505T0600",
-        "datetime": "2020-05-05T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200505T0600/20200505T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200505T1330",
       "geometry": {
         "coordinates": [
@@ -20470,60 +19822,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200506T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200506T0600",
-        "title": "20200506T0600",
-        "datetime": "2020-05-06T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200506T0600/20200506T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200506T1330",
       "geometry": {
         "coordinates": [
@@ -20621,60 +19919,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200507T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200507T0600",
-        "title": "20200507T0600",
-        "datetime": "2020-05-07T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200507T0600/20200507T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -24844,60 +24088,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200602T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200602T0600",
-        "title": "20200602T0600",
-        "datetime": "2020-06-02T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200602T0600/20200602T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200602T1330",
       "geometry": {
         "coordinates": [
@@ -25157,60 +24347,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200604T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200604T0600",
-        "title": "20200604T0600",
-        "datetime": "2020-06-04T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200604T0600/20200604T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -25492,60 +24628,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200606T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200606T0600",
-        "title": "20200606T0600",
-        "datetime": "2020-06-06T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200606T0600/20200606T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200606T1330",
       "geometry": {
         "coordinates": [
@@ -25643,60 +24725,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200607T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200607T0600",
-        "title": "20200607T0600",
-        "datetime": "2020-06-07T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200607T0600/20200607T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -25816,60 +24844,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200608T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200608T0600",
-        "title": "20200608T0600",
-        "datetime": "2020-06-08T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200608T0600/20200608T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200608T1330",
       "geometry": {
         "coordinates": [
@@ -25967,60 +24941,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200609T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200609T0600",
-        "title": "20200609T0600",
-        "datetime": "2020-06-09T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200609T0600/20200609T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -26626,60 +25546,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200613T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200613T0600",
-        "title": "20200613T0600",
-        "datetime": "2020-06-13T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200613T0600/20200613T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200613T1330",
       "geometry": {
         "coordinates": [
@@ -26777,60 +25643,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200614T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200614T0600",
-        "title": "20200614T0600",
-        "datetime": "2020-06-14T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200614T0600/20200614T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -27436,60 +26248,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200618T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200618T0600",
-        "title": "20200618T0600",
-        "datetime": "2020-06-18T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200618T0600/20200618T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200618T1330",
       "geometry": {
         "coordinates": [
@@ -28073,60 +26831,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200622T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200622T0600",
-        "title": "20200622T0600",
-        "datetime": "2020-06-22T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200622T0600/20200622T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -29218,60 +27922,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200629T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200629T0600",
-        "title": "20200629T0600",
-        "datetime": "2020-06-29T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200629T0600/20200629T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200629T1330",
       "geometry": {
         "coordinates": [
@@ -29380,60 +28030,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200630T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200630T0600",
-        "title": "20200630T0600",
-        "datetime": "2020-06-30T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200630T0600/20200630T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200630T1330",
       "geometry": {
         "coordinates": [
@@ -29531,60 +28127,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200701T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200701T0600",
-        "title": "20200701T0600",
-        "datetime": "2020-07-01T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200701T0600/20200701T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -30190,60 +28732,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200705T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200705T0600",
-        "title": "20200705T0600",
-        "datetime": "2020-07-05T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200705T0600/20200705T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200705T1330",
       "geometry": {
         "coordinates": [
@@ -30838,60 +29326,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200709T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200709T0600",
-        "title": "20200709T0600",
-        "datetime": "2020-07-09T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200709T0600/20200709T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200709T1330",
       "geometry": {
         "coordinates": [
@@ -31324,60 +29758,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200712T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200712T0600",
-        "title": "20200712T0600",
-        "datetime": "2020-07-12T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200712T0600/20200712T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200712T1330",
       "geometry": {
         "coordinates": [
@@ -31475,60 +29855,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200713T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200713T0600",
-        "title": "20200713T0600",
-        "datetime": "2020-07-13T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200713T0600/20200713T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -31648,60 +29974,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200714T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200714T0600",
-        "title": "20200714T0600",
-        "datetime": "2020-07-14T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200714T0600/20200714T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200714T1330",
       "geometry": {
         "coordinates": [
@@ -31799,60 +30071,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200715T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200715T0600",
-        "title": "20200715T0600",
-        "datetime": "2020-07-15T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200715T0600/20200715T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -31972,60 +30190,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200716T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200716T0600",
-        "title": "20200716T0600",
-        "datetime": "2020-07-16T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200716T0600/20200716T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200716T1330",
       "geometry": {
         "coordinates": [
@@ -32123,60 +30287,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200717T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200717T0600",
-        "title": "20200717T0600",
-        "datetime": "2020-07-17T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200717T0600/20200717T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -32782,60 +30892,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200721T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200721T0600",
-        "title": "20200721T0600",
-        "datetime": "2020-07-21T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200721T0600/20200721T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200721T1330",
       "geometry": {
         "coordinates": [
@@ -32944,60 +31000,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200722T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200722T0600",
-        "title": "20200722T0600",
-        "datetime": "2020-07-22T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200722T0600/20200722T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200722T1330",
       "geometry": {
         "coordinates": [
@@ -33095,60 +31097,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200723T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200723T0600",
-        "title": "20200723T0600",
-        "datetime": "2020-07-23T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200723T0600/20200723T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -33430,60 +31378,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200725T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200725T0600",
-        "title": "20200725T0600",
-        "datetime": "2020-07-25T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200725T0600/20200725T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200725T1330",
       "geometry": {
         "coordinates": [
@@ -33754,60 +31648,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200727T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200727T0600",
-        "title": "20200727T0600",
-        "datetime": "2020-07-27T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200727T0600/20200727T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200727T1330",
       "geometry": {
         "coordinates": [
@@ -33905,60 +31745,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200728T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200728T0600",
-        "title": "20200728T0600",
-        "datetime": "2020-07-28T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200728T0600/20200728T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -34078,60 +31864,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200729T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200729T0600",
-        "title": "20200729T0600",
-        "datetime": "2020-07-29T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200729T0600/20200729T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200729T1330",
       "geometry": {
         "coordinates": [
@@ -34240,60 +31972,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200730T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200730T0600",
-        "title": "20200730T0600",
-        "datetime": "2020-07-30T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200730T0600/20200730T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200730T1330",
       "geometry": {
         "coordinates": [
@@ -34391,60 +32069,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200731T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200731T0600",
-        "title": "20200731T0600",
-        "datetime": "2020-07-31T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200731T0600/20200731T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -34726,60 +32350,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200802T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200802T0600",
-        "title": "20200802T0600",
-        "datetime": "2020-08-02T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200802T0600/20200802T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200802T1330",
       "geometry": {
         "coordinates": [
@@ -34877,60 +32447,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200803T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200803T0600",
-        "title": "20200803T0600",
-        "datetime": "2020-08-03T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200803T0600/20200803T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -35374,60 +32890,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200806T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200806T0600",
-        "title": "20200806T0600",
-        "datetime": "2020-08-06T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200806T0600/20200806T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200806T1330",
       "geometry": {
         "coordinates": [
@@ -35698,60 +33160,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200808T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200808T0600",
-        "title": "20200808T0600",
-        "datetime": "2020-08-08T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200808T0600/20200808T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200808T1330",
       "geometry": {
         "coordinates": [
@@ -35849,60 +33257,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200809T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200809T0600",
-        "title": "20200809T0600",
-        "datetime": "2020-08-09T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200809T0600/20200809T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -36346,60 +33700,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200812T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200812T0600",
-        "title": "20200812T0600",
-        "datetime": "2020-08-12T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200812T0600/20200812T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200812T1330",
       "geometry": {
         "coordinates": [
@@ -36659,60 +33959,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200814T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200814T0600",
-        "title": "20200814T0600",
-        "datetime": "2020-08-14T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200814T0600/20200814T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -37156,60 +34402,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200817T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200817T0600",
-        "title": "20200817T0600",
-        "datetime": "2020-08-17T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200817T0600/20200817T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200817T1330",
       "geometry": {
         "coordinates": [
@@ -37307,60 +34499,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200818T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200818T0600",
-        "title": "20200818T0600",
-        "datetime": "2020-08-18T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200818T0600/20200818T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -37480,60 +34618,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200819T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200819T0600",
-        "title": "20200819T0600",
-        "datetime": "2020-08-19T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200819T0600/20200819T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200819T1330",
       "geometry": {
         "coordinates": [
@@ -37631,60 +34715,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200820T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200820T0600",
-        "title": "20200820T0600",
-        "datetime": "2020-08-20T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200820T0600/20200820T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -37804,60 +34834,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200821T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200821T0600",
-        "title": "20200821T0600",
-        "datetime": "2020-08-21T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200821T0600/20200821T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200821T1330",
       "geometry": {
         "coordinates": [
@@ -37955,60 +34931,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200822T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200822T0600",
-        "title": "20200822T0600",
-        "datetime": "2020-08-22T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200822T0600/20200822T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -38128,60 +35050,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200823T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200823T0600",
-        "title": "20200823T0600",
-        "datetime": "2020-08-23T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200823T0600/20200823T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200823T1330",
       "geometry": {
         "coordinates": [
@@ -38279,60 +35147,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200824T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200824T0600",
-        "title": "20200824T0600",
-        "datetime": "2020-08-24T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200824T0600/20200824T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -38452,60 +35266,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200825T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200825T0600",
-        "title": "20200825T0600",
-        "datetime": "2020-08-25T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200825T0600/20200825T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200825T1330",
       "geometry": {
         "coordinates": [
@@ -38603,60 +35363,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200826T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200826T0600",
-        "title": "20200826T0600",
-        "datetime": "2020-08-26T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200826T0600/20200826T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -38938,60 +35644,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200828T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200828T0600",
-        "title": "20200828T0600",
-        "datetime": "2020-08-28T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200828T0600/20200828T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200828T1330",
       "geometry": {
         "coordinates": [
@@ -39089,60 +35741,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200829T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200829T0600",
-        "title": "20200829T0600",
-        "datetime": "2020-08-29T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200829T0600/20200829T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -39262,60 +35860,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200830T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200830T0600",
-        "title": "20200830T0600",
-        "datetime": "2020-08-30T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200830T0600/20200830T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200830T1330",
       "geometry": {
         "coordinates": [
@@ -39413,60 +35957,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200831T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200831T0600",
-        "title": "20200831T0600",
-        "datetime": "2020-08-31T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200831T0600/20200831T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -39586,60 +36076,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200901T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200901T0600",
-        "title": "20200901T0600",
-        "datetime": "2020-09-01T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200901T0600/20200901T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200901T1330",
       "geometry": {
         "coordinates": [
@@ -39737,60 +36173,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200902T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200902T0600",
-        "title": "20200902T0600",
-        "datetime": "2020-09-02T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200902T0600/20200902T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -39910,60 +36292,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200903T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200903T0600",
-        "title": "20200903T0600",
-        "datetime": "2020-09-03T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200903T0600/20200903T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200903T1330",
       "geometry": {
         "coordinates": [
@@ -40061,60 +36389,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200904T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200904T0600",
-        "title": "20200904T0600",
-        "datetime": "2020-09-04T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200904T0600/20200904T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -40234,60 +36508,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200905T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200905T0600",
-        "title": "20200905T0600",
-        "datetime": "2020-09-05T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200905T0600/20200905T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200905T1330",
       "geometry": {
         "coordinates": [
@@ -40385,60 +36605,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200906T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200906T0600",
-        "title": "20200906T0600",
-        "datetime": "2020-09-06T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200906T0600/20200906T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -40558,60 +36724,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200907T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200907T0600",
-        "title": "20200907T0600",
-        "datetime": "2020-09-07T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200907T0600/20200907T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200907T1330",
       "geometry": {
         "coordinates": [
@@ -40709,60 +36821,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200908T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200908T0600",
-        "title": "20200908T0600",
-        "datetime": "2020-09-08T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200908T0600/20200908T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -40882,60 +36940,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200909T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200909T0600",
-        "title": "20200909T0600",
-        "datetime": "2020-09-09T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200909T0600/20200909T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200909T1330",
       "geometry": {
         "coordinates": [
@@ -41033,60 +37037,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200910T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200910T0600",
-        "title": "20200910T0600",
-        "datetime": "2020-09-10T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200910T0600/20200910T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -41206,60 +37156,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200911T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200911T0600",
-        "title": "20200911T0600",
-        "datetime": "2020-09-11T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200911T0600/20200911T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200911T1330",
       "geometry": {
         "coordinates": [
@@ -41357,60 +37253,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200912T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200912T0600",
-        "title": "20200912T0600",
-        "datetime": "2020-09-12T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200912T0600/20200912T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -41530,60 +37372,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200913T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200913T0600",
-        "title": "20200913T0600",
-        "datetime": "2020-09-13T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200913T0600/20200913T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200913T1330",
       "geometry": {
         "coordinates": [
@@ -41681,60 +37469,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200914T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200914T0600",
-        "title": "20200914T0600",
-        "datetime": "2020-09-14T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200914T0600/20200914T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -41854,60 +37588,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200915T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200915T0600",
-        "title": "20200915T0600",
-        "datetime": "2020-09-15T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200915T0600/20200915T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200915T1330",
       "geometry": {
         "coordinates": [
@@ -42005,60 +37685,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200916T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200916T0600",
-        "title": "20200916T0600",
-        "datetime": "2020-09-16T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200916T0600/20200916T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -42178,60 +37804,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200917T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200917T0600",
-        "title": "20200917T0600",
-        "datetime": "2020-09-17T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200917T0600/20200917T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200917T1330",
       "geometry": {
         "coordinates": [
@@ -42329,60 +37901,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200918T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200918T0600",
-        "title": "20200918T0600",
-        "datetime": "2020-09-18T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200918T0600/20200918T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -42502,60 +38020,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200919T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200919T0600",
-        "title": "20200919T0600",
-        "datetime": "2020-09-19T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200919T0600/20200919T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200919T1330",
       "geometry": {
         "coordinates": [
@@ -42653,60 +38117,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200920T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200920T0600",
-        "title": "20200920T0600",
-        "datetime": "2020-09-20T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200920T0600/20200920T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -42826,60 +38236,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200921T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200921T0600",
-        "title": "20200921T0600",
-        "datetime": "2020-09-21T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200921T0600/20200921T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200921T1330",
       "geometry": {
         "coordinates": [
@@ -42977,60 +38333,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200922T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200922T0600",
-        "title": "20200922T0600",
-        "datetime": "2020-09-22T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200922T0600/20200922T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -43636,60 +38938,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200926T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200926T0600",
-        "title": "20200926T0600",
-        "datetime": "2020-09-26T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200926T0600/20200926T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200926T1330",
       "geometry": {
         "coordinates": [
@@ -43960,60 +39208,6 @@
     },
     {
       "type": "Feature",
-      "id": "20200928T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200928T0600",
-        "title": "20200928T0600",
-        "datetime": "2020-09-28T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200928T0600/20200928T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20200928T1330",
       "geometry": {
         "coordinates": [
@@ -44111,60 +39305,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20200929T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20200929T0600",
-        "title": "20200929T0600",
-        "datetime": "2020-09-29T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20200929T0600/20200929T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -44446,60 +39586,6 @@
     },
     {
       "type": "Feature",
-      "id": "20201001T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201001T0600",
-        "title": "20201001T0600",
-        "datetime": "2020-10-01T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201001T0600/20201001T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20201001T1330",
       "geometry": {
         "coordinates": [
@@ -44759,60 +39845,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20201003T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201003T0600",
-        "title": "20201003T0600",
-        "datetime": "2020-10-03T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201003T0600/20201003T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -45256,60 +40288,6 @@
     },
     {
       "type": "Feature",
-      "id": "20201006T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201006T0600",
-        "title": "20201006T0600",
-        "datetime": "2020-10-06T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201006T0600/20201006T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20201006T1330",
       "geometry": {
         "coordinates": [
@@ -45407,60 +40385,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20201007T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201007T0600",
-        "title": "20201007T0600",
-        "datetime": "2020-10-07T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201007T0600/20201007T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -45904,60 +40828,6 @@
     },
     {
       "type": "Feature",
-      "id": "20201010T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201010T0600",
-        "title": "20201010T0600",
-        "datetime": "2020-10-10T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201010T0600/20201010T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20201010T1330",
       "geometry": {
         "coordinates": [
@@ -46228,60 +41098,6 @@
     },
     {
       "type": "Feature",
-      "id": "20201012T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201012T0600",
-        "title": "20201012T0600",
-        "datetime": "2020-10-12T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201012T0600/20201012T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20201012T1330",
       "geometry": {
         "coordinates": [
@@ -46541,60 +41357,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20201014T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201014T0600",
-        "title": "20201014T0600",
-        "datetime": "2020-10-14T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201014T0600/20201014T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -48485,60 +43247,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20201026T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201026T0600",
-        "title": "20201026T0600",
-        "datetime": "2020-10-26T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201026T0600/20201026T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
@@ -50915,60 +45623,6 @@
         "asset_keys": [
           "lst",
           "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20201110T0600",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20201110T0600",
-        "title": "20201110T0600",
-        "datetime": "2020-11-10T06:00:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "swc",
-        "collection_title": "Soil Water Content",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/swc/20201110T0600/20201110T0600.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "qf",
-          "swc"
         ]
       },
       "bbox": [
