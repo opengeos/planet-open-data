@@ -3680,67 +3680,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250407_035451_00_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              106.62015232395191,
-              10.932700725032094
-            ],
-            [
-              106.59595359085495,
-              10.777187297578793
-            ],
-            [
-              106.77946758554621,
-              10.74422514543046
-            ],
-            [
-              106.81856896212841,
-              10.901284316117728
-            ],
-            [
-              106.62015232395191,
-              10.932700725032094
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250407_035451_00_4001",
-        "title": "TanagerScene 20250407_035451_00_4001 Core Imagery",
-        "datetime": "2025-04-07T03:54:51.012445Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250407_035451_00_4001/20250407_035451_00_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        106.59595359085495,
-        10.74422514543046,
-        106.81856896212841,
-        10.932700725032094
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250407_035509_25_4001",
       "geometry": {
         "coordinates": [
@@ -3802,67 +3741,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250407_035509_25_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              106.59595358895785,
-              10.77718728721292
-            ],
-            [
-              106.56597038950946,
-              10.622452514498487
-            ],
-            [
-              106.74715978426075,
-              10.586277284470714
-            ],
-            [
-              106.77946758310465,
-              10.744225134991966
-            ],
-            [
-              106.59595358895785,
-              10.77718728721292
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250407_035509_25_4001",
-        "title": "TanagerScene 20250407_035509_25_4001 Core Imagery",
-        "datetime": "2025-04-07T03:55:09.265846Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250407_035509_25_4001/20250407_035509_25_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        106.56597038950946,
-        10.586277284470714,
-        106.77946758310465,
-        10.77718728721292
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250407_035527_47_4001",
       "geometry": {
         "coordinates": [
@@ -3902,67 +3780,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/agriculture/20250407_035527_47_4001/20250407_035527_47_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        106.53005721289843,
-        10.426990452983638,
-        106.74715978426075,
-        10.622452514498487
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250407_035527_47_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              106.56597038950946,
-              10.622452514498487
-            ],
-            [
-              106.53005721289843,
-              10.469025146315317
-            ],
-            [
-              106.72153993528683,
-              10.426990452983638
-            ],
-            [
-              106.74715978426075,
-              10.586277284470714
-            ],
-            [
-              106.56597038950946,
-              10.622452514498487
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250407_035527_47_4001",
-        "title": "TanagerScene 20250407_035527_47_4001 Core Imagery",
-        "datetime": "2025-04-07T03:55:27.486058Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20250407_035527_47_4001/20250407_035527_47_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -4473,67 +4290,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250411_163421_16_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -67.1051277402672,
-              66.47846850878915
-            ],
-            [
-              -67.28425291635293,
-              66.27927835842623
-            ],
-            [
-              -66.85086120321344,
-              66.21612233391994
-            ],
-            [
-              -66.66713554355412,
-              66.41473668581698
-            ],
-            [
-              -67.1051277402672,
-              66.47846850878915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250411_163421_16_4001",
-        "title": "TanagerScene 20250411_163421_16_4001 Core Imagery",
-        "datetime": "2025-04-11T16:34:21.163402Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "snow-ice",
-        "collection_title": "Snow and Ice",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/snow-ice/20250411_163421_16_4001/20250411_163421_16_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -67.28425291635293,
-        66.21612233391994,
-        -66.66713554355412,
-        66.47846850878915
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250412_111800_00_4001",
       "geometry": {
         "coordinates": [
@@ -4695,67 +4451,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/agriculture/20250412_111804_16_4001/20250412_111804_16_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        6.357320312980707,
-        52.994861093783186,
-        6.732547053634636,
-        53.184024256854464
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250412_111804_16_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              6.41786233591305,
-              53.184024256854464
-            ],
-            [
-              6.357320312980707,
-              53.04277667915757
-            ],
-            [
-              6.67182689502995,
-              52.994861093783186
-            ],
-            [
-              6.732547053634636,
-              53.13448000525837
-            ],
-            [
-              6.41786233591305,
-              53.184024256854464
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250412_111804_16_4001",
-        "title": "TanagerScene 20250412_111804_16_4001 Core Imagery",
-        "datetime": "2025-04-12T11:18:04.165094Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250412_111804_16_4001/20250412_111804_16_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -6226,67 +5921,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/agriculture/20250503_112042_00_4001/20250503_112042_00_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        5.1335944396702,
-        52.29679604805844,
-        5.487539043361088,
-        52.48484955491355
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250503_112042_00_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              5.192549830662351,
-              52.48484955491355
-            ],
-            [
-              5.1335944396702,
-              52.34302695462647
-            ],
-            [
-              5.427545571415263,
-              52.29679604805844
-            ],
-            [
-              5.487539043361088,
-              52.43788450196249
-            ],
-            [
-              5.192549830662351,
-              52.48484955491355
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250503_112042_00_4001",
-        "title": "TanagerScene 20250503_112042_00_4001 Core Imagery",
-        "datetime": "2025-05-03T11:20:42Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250503_112042_00_4001/20250503_112042_00_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -11063,67 +10697,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250724_144826_58_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -58.67496444705686,
-              -34.2687386805137
-            ],
-            [
-              -58.7141055901102,
-              -34.42134216573006
-            ],
-            [
-              -58.49282478443264,
-              -34.46006129358023
-            ],
-            [
-              -58.45417106848554,
-              -34.308377463413066
-            ],
-            [
-              -58.67496444705686,
-              -34.2687386805137
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250724_144826_58_4001",
-        "title": "TanagerScene 20250724_144826_58_4001 Core Imagery",
-        "datetime": "2025-07-24T14:48:26.582000Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250724_144826_58_4001/20250724_144826_58_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -58.7141055901102,
-        -34.46006129358023,
-        -58.45417106848554,
-        -34.2687386805137
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250724_144830_83_4001",
       "geometry": {
         "coordinates": [
@@ -12771,67 +12344,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250824_171853_67_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -88.43547042712784,
-              18.63698222713863
-            ],
-            [
-              -88.46562243511693,
-              18.491052576270565
-            ],
-            [
-              -88.28001192163296,
-              18.45601576175502
-            ],
-            [
-              -88.24944511677322,
-              18.601735851640555
-            ],
-            [
-              -88.43547042712784,
-              18.63698222713863
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250824_171853_67_4001",
-        "title": "TanagerScene 20250824_171853_67_4001 Core Imagery",
-        "datetime": "2025-08-24T17:18:53.676000Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250824_171853_67_4001/20250824_171853_67_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -88.46562243511693,
-        18.45601576175502,
-        -88.24944511677322,
-        18.63698222713863
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250824_171857_84_4001",
       "geometry": {
         "coordinates": [
@@ -12871,67 +12383,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/natural-lands/20250824_171857_84_4001/20250824_171857_84_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -88.49591740594977,
-        18.310226290436674,
-        -88.28001192163296,
-        18.491052576270565
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250824_171857_84_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -88.46562243511693,
-              18.491052576270565
-            ],
-            [
-              -88.49591740594977,
-              18.34512123442163
-            ],
-            [
-              -88.31054073713571,
-              18.310226290436674
-            ],
-            [
-              -88.28001192163296,
-              18.45601576175502
-            ],
-            [
-              -88.46562243511693,
-              18.491052576270565
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250824_171857_84_4001",
-        "title": "TanagerScene 20250824_171857_84_4001 Core Imagery",
-        "datetime": "2025-08-24T17:18:57.841094Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20250824_171857_84_4001/20250824_171857_84_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -13115,67 +12566,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/natural-lands/20250827_091452_85_4001/20250827_091452_85_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        27.80013979984794,
-        -15.8241936585786,
-        28.01315886534744,
-        -15.64470416874186
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250827_091452_85_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              27.829793458188515,
-              -15.64470416874186
-            ],
-            [
-              27.80013979984794,
-              -15.789335064004748
-            ],
-            [
-              27.98352877753144,
-              -15.8241936585786
-            ],
-            [
-              28.01315886534744,
-              -15.679111293427106
-            ],
-            [
-              27.829793458188515,
-              -15.64470416874186
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250827_091452_85_4001",
-        "title": "TanagerScene 20250827_091452_85_4001 Core Imagery",
-        "datetime": "2025-08-27T09:14:52.850093Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20250827_091452_85_4001/20250827_091452_85_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -13603,67 +12993,6 @@
         "catalog_id": "tanager-core-imagery",
         "catalog_title": "Planet Tanager Sample Products",
         "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/natural-lands/20250831_185120_93_4001/20250831_185120_93_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -111.49869779143773,
-        26.021766922100355,
-        -111.2383457667967,
-        26.276589806259274
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250831_185120_93_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -111.45012335124544,
-              26.276589806259274
-            ],
-            [
-              -111.49869779143773,
-              26.06043822806777
-            ],
-            [
-              -111.28730616630321,
-              26.021766922100355
-            ],
-            [
-              -111.2383457667967,
-              26.239740512937566
-            ],
-            [
-              -111.45012335124544,
-              26.276589806259274
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250831_185120_93_4001",
-        "title": "TanagerScene 20250831_185120_93_4001 Core Imagery",
-        "datetime": "2025-08-31T18:51:20.930000Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20250831_185120_93_4001/20250831_185120_93_4001.json",
         "asset_count": 9,
         "asset_keys": [
           "basic_beta_udm",
@@ -15028,67 +14357,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250918_112731_80_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              5.985601518157663,
-              49.44721298309165
-            ],
-            [
-              5.906317229344888,
-              49.23180239005103
-            ],
-            [
-              6.178159783292147,
-              49.18895417986519
-            ],
-            [
-              6.258874351459775,
-              49.404273333808746
-            ],
-            [
-              5.985601518157663,
-              49.44721298309165
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250918_112731_80_4001",
-        "title": "TanagerScene 20250918_112731_80_4001 Core Imagery",
-        "datetime": "2025-09-18T11:27:31.809999Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20250918_112731_80_4001/20250918_112731_80_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        5.906317229344888,
-        49.18895417986519,
-        6.258874351459775,
-        49.44721298309165
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250918_112737_91_4001",
       "geometry": {
         "coordinates": [
@@ -15760,67 +15028,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250926_092059_95_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              33.55782473217576,
-              27.565149621161954
-            ],
-            [
-              33.51147360689734,
-              27.372186565098417
-            ],
-            [
-              33.71045637551875,
-              27.333639798504727
-            ],
-            [
-              33.75755119812752,
-              27.52578601967751
-            ],
-            [
-              33.55782473217576,
-              27.565149621161954
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250926_092059_95_4001",
-        "title": "TanagerScene 20250926_092059_95_4001 Core Imagery",
-        "datetime": "2025-09-26T09:20:59.952000Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20250926_092059_95_4001/20250926_092059_95_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        33.51147360689734,
-        27.333639798504727,
-        33.75755119812752,
-        27.565149621161954
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250928_111052_93_4001",
       "geometry": {
         "coordinates": [
@@ -16122,67 +15329,6 @@
         9.983507013648,
         37.16187942272023,
         10.165802573205477
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20251001_165049_07_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -77.58151559383633,
-              43.38161139083179
-            ],
-            [
-              -77.64024314382308,
-              43.16439941708977
-            ],
-            [
-              -77.36992705664699,
-              43.123982136196574
-            ],
-            [
-              -77.30936090127204,
-              43.34310278419329
-            ],
-            [
-              -77.58151559383633,
-              43.38161139083179
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20251001_165049_07_4001",
-        "title": "TanagerScene 20251001_165049_07_4001 Core Imagery",
-        "datetime": "2025-10-01T16:50:49.072000Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "coastal-water-bodies",
-        "collection_title": "Coastal and Water Bodies",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/coastal-water-bodies/20251001_165049_07_4001/20251001_165049_07_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -77.64024314382308,
-        43.123982136196574,
-        -77.30936090127204,
-        43.38161139083179
       ]
     },
     {
@@ -16526,67 +15672,6 @@
         "datetime": "2025-10-15T16:53:01.897840Z",
         "start_datetime": null,
         "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20251015_165301_89_4001/20251015_165301_89_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -77.77036876048743,
-        42.905577922393654,
-        -77.43149796332915,
-        43.182596492732905
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20251015_165301_89_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -77.70014401592671,
-              43.182596492732905
-            ],
-            [
-              -77.77036876048743,
-              42.96132616774715
-            ],
-            [
-              -77.50139300816781,
-              42.905577922393654
-            ],
-            [
-              -77.43149796332915,
-              43.12985152449663
-            ],
-            [
-              -77.70014401592671,
-              43.182596492732905
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20251015_165301_89_4001",
-        "title": "TanagerScene 20251015_165301_89_4001 Core Imagery",
-        "datetime": "2025-10-15T16:53:01.897840Z",
-        "start_datetime": null,
-        "end_datetime": null,
         "collection": "ROCX2025",
         "collection_title": "ROCX 2025",
         "catalog_id": "tanager-core-imagery",
@@ -16732,67 +15817,6 @@
         43.13409579101486,
         -77.36126714065985,
         43.40070992353285
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20251029_165501_94_4001",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -77.69888082837019,
-              43.17749327557347
-            ],
-            [
-              -77.76862306092163,
-              42.95438888497443
-            ],
-            [
-              -77.50408501204105,
-              42.908612537953175
-            ],
-            [
-              -77.43336007373999,
-              43.134095782216804
-            ],
-            [
-              -77.69888082837019,
-              43.17749327557347
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20251029_165501_94_4001",
-        "title": "TanagerScene 20251029_165501_94_4001 Core Imagery",
-        "datetime": "2025-10-29T16:55:01.943591Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "urban",
-        "collection_title": "Urban",
-        "catalog_id": "tanager-core-imagery",
-        "catalog_title": "Planet Tanager Sample Products",
-        "stac_href": "https://www.planet.com/data/stac/tanager-core-imagery/urban/20251029_165501_94_4001/20251029_165501_94_4001.json",
-        "asset_count": 9,
-        "asset_keys": [
-          "basic_beta_udm",
-          "basic_radiance_hdf5",
-          "basic_sr_hdf5",
-          "geolocation_array",
-          "ortho_beta_udm",
-          "ortho_radiance_hdf5",
-          "ortho_sr_hdf5",
-          "ortho_visual",
-          "thumbnail"
-        ]
-      },
-      "bbox": [
-        -77.76862306092163,
-        42.908612537953175,
-        -77.43336007373999,
-        43.17749327557347
       ]
     },
     {
