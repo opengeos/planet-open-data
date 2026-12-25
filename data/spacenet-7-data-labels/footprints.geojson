@@ -26133,6 +26133,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_03",
+        "title": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_03",
+        "datetime": "2018-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_03/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_03.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -117.20214843750004,
+        33.10078135582419,
+        -117.15820312500614,
+        33.137551192346145
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_04",
       "geometry": {
         "coordinates": [
@@ -26345,6 +26398,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_08",
+        "title": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_08",
+        "datetime": "2018-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_08/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -117.20214843750004,
+        33.10078135582419,
+        -117.15820312500614,
+        33.137551192346145
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_09",
       "geometry": {
         "coordinates": [
@@ -26437,6 +26543,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_10/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -117.20214843750004,
+        33.10078135582419,
+        -117.15820312500614,
+        33.137551192346145
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_11",
+        "title": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_11/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2018_11.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -26702,6 +26861,112 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_04/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -117.20214843750004,
+        33.10078135582419,
+        -117.15820312500614,
+        33.137551192346145
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_05",
+        "title": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_05",
+        "datetime": "2019-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_05/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -117.20214843750004,
+        33.10078135582419,
+        -117.15820312500614,
+        33.137551192346145
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.137551192346145
+            ],
+            [
+              -117.15820312500614,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.10078135582419
+            ],
+            [
+              -117.20214843750004,
+              33.137551192346145
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_06",
+        "title": "sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_06",
+        "datetime": "2019-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_06/sn7_train_labels_L15-0357E-1223N_1429_3296_13_2019_06.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -34666,6 +34931,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_01",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_01",
+        "datetime": "2018-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_01/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_01.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_02",
       "geometry": {
         "coordinates": [
@@ -34772,6 +35090,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_04",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_04",
+        "datetime": "2018-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_04/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_05",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_05",
+        "datetime": "2018-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_05/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_06",
       "geometry": {
         "coordinates": [
@@ -34811,6 +35235,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_06/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_07",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_07",
+        "datetime": "2018-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_07/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_07.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -34970,6 +35447,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_10/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_11",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_11/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2018_11.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -35196,6 +35726,324 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_04",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_04",
+        "datetime": "2019-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_04/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_05",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_05",
+        "datetime": "2019-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_05/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_06",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_06",
+        "datetime": "2019-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_06/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_07",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_07",
+        "datetime": "2019-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_07/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_08",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_08",
+        "datetime": "2019-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_08/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_09",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_09",
+        "datetime": "2019-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_09/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_10",
       "geometry": {
         "coordinates": [
@@ -35288,6 +36136,112 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_11/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_11.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_12",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_12",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_12",
+        "datetime": "2019-12-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_12/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2019_12.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -94.306640625,
+        36.31512514748541,
+        -94.26269531250611,
+        36.35052700542763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2020_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.306640625,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.35052700542763
+            ],
+            [
+              -94.26269531250611,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.31512514748541
+            ],
+            [
+              -94.306640625,
+              36.35052700542763
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2020_01",
+        "title": "sn7_train_labels_L15-0487E-1246N_1950_3207_13_2020_01",
+        "datetime": "2020-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2020_01/sn7_train_labels_L15-0487E-1246N_1950_3207_13_2020_01.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -48711,6 +49665,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_01",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_01",
+        "datetime": "2018-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_01/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_01.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_02",
       "geometry": {
         "coordinates": [
@@ -48750,6 +49757,165 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_02/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_02.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_03",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_03",
+        "datetime": "2018-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_03/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_03.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_04",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_04",
+        "datetime": "2018-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_04/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_05",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_05",
+        "datetime": "2018-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_05/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_05.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -48817,6 +49983,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_07",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_07",
+        "datetime": "2018-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_07/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_09",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_09",
+        "datetime": "2018-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_09/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_10",
       "geometry": {
         "coordinates": [
@@ -48856,6 +50128,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_10/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_11",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_11/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2018_11.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -48962,6 +50287,165 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_01/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_01.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_02",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_02",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_02",
+        "datetime": "2019-02-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_02/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_02.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_03",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_03",
+        "datetime": "2019-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_03/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_03.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_04",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_04",
+        "datetime": "2019-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_04/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_04.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -49135,6 +50619,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.4462890625,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.689881366624668
+            ],
+            [
+              -17.4462890625,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_08",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_08",
+        "datetime": "2019-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_08/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.4462890625,
+        14.689881366624668,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_10",
       "geometry": {
         "coordinates": [
@@ -49174,6 +50711,165 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_10/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.446289062499996,
+        14.689881366624672,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_11",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_11",
+        "datetime": "2019-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_11/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_11.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.446289062499996,
+        14.689881366624672,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_12",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_12",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_12",
+        "datetime": "2019-12-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_12/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2019_12.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        -17.446289062499996,
+        14.689881366624672,
+        -17.4023437500061,
+        14.73238608141845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2020_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.73238608141845
+            ],
+            [
+              -17.4023437500061,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.689881366624672
+            ],
+            [
+              -17.446289062499996,
+              14.73238608141845
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2020_01",
+        "title": "sn7_train_labels_L15-0924E-1108N_3699_3757_13_2020_01",
+        "datetime": "2020-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2020_01/sn7_train_labels_L15-0924E-1108N_3699_3757_13_2020_01.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -60530,6 +62226,165 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_08",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_08",
+        "datetime": "2017-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_08/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_09",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_09",
+        "datetime": "2017-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_09/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_10",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_10",
+        "datetime": "2017-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_10/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_11",
       "geometry": {
         "coordinates": [
@@ -60569,6 +62424,165 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_11/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2017_11.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_01",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_01",
+        "datetime": "2018-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_01/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_01.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_02",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_02",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_02",
+        "datetime": "2018-02-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_02/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_02.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_03",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_03",
+        "datetime": "2018-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_03/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_03.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -60728,6 +62742,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_06/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_07",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_07",
+        "datetime": "2018-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_07/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2018_07.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -61205,6 +63272,218 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_04/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_05",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_05",
+        "datetime": "2019-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_05/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_06",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_06",
+        "datetime": "2019-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_06/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_07",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_07",
+        "datetime": "2019-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_07/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        31.596679683167814,
+        30.03105542280016,
+        31.64062499566171,
+        30.069093960694957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              31.596679683167814,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.069093960694957
+            ],
+            [
+              31.64062499566171,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.03105542280016
+            ],
+            [
+              31.596679683167814,
+              30.069093960694957
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_08",
+        "title": "sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_08",
+        "datetime": "2019-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_08/sn7_train_labels_L15-1203E-1203N_4815_3378_13_2019_08.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -66784,6 +69063,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              44.34082031249999,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.562317701914827
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_06",
+        "title": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_06",
+        "datetime": "2018-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_06/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        44.34082031249999,
+        14.519780046331972,
+        44.38476562499389,
+        14.562317701914827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              44.34082031249999,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.562317701914827
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_07",
+        "title": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_07",
+        "datetime": "2018-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_07/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        44.34082031249999,
+        14.519780046331972,
+        44.38476562499389,
+        14.562317701914827
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_08",
       "geometry": {
         "coordinates": [
@@ -66929,6 +69314,112 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_10/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        44.34082031249999,
+        14.519780046331972,
+        44.38476562499389,
+        14.562317701914827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              44.34082031249999,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.562317701914827
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_11",
+        "title": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_11/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_11.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        44.34082031249999,
+        14.519780046331972,
+        44.38476562499389,
+        14.562317701914827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_12",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              44.34082031249999,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.562317701914827
+            ],
+            [
+              44.38476562499389,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.519780046331972
+            ],
+            [
+              44.34082031249999,
+              14.562317701914827
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_12",
+        "title": "sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_12",
+        "datetime": "2018-12-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_12/sn7_train_labels_L15-1276E-1107N_5105_3761_13_2018_12.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -70282,6 +72773,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_01",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_01",
+        "datetime": "2018-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_01/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_01.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_02",
       "geometry": {
         "coordinates": [
@@ -70441,6 +72985,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_05",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_05",
+        "datetime": "2018-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_05/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_06",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_06",
+        "datetime": "2018-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_06/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_07",
       "geometry": {
         "coordinates": [
@@ -70547,6 +73197,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_09",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_09",
+        "datetime": "2018-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_09/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_10",
       "geometry": {
         "coordinates": [
@@ -70586,6 +73289,112 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_10/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_11",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_11/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2018_11.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        48.20800781249999,
+        46.3165841818264,
+        48.251953124993896,
+        46.346927610556754
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2019_01",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              48.20800781249999,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.346927610556754
+            ],
+            [
+              48.251953124993896,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.3165841818264
+            ],
+            [
+              48.20800781249999,
+              46.346927610556754
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2019_01",
+        "title": "sn7_train_labels_L15-1298E-1322N_5193_2903_13_2019_01",
+        "datetime": "2019-01-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2019_01/sn7_train_labels_L15-1298E-1322N_5193_2903_13_2019_01.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -71289,6 +74098,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_02",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_02",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_02",
+        "datetime": "2018-02-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_02/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_02.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_03",
       "geometry": {
         "coordinates": [
@@ -71342,6 +74204,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_04",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_04",
+        "datetime": "2018-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_04/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_05",
       "geometry": {
         "coordinates": [
@@ -71381,6 +74296,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_05/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_06",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_06",
+        "datetime": "2018-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_06/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_06.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -71487,6 +74455,165 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_08/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_09",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_09",
+        "datetime": "2018-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_09/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_10",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_10",
+        "datetime": "2018-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_10/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_11",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_11",
+        "datetime": "2018-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_11/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2018_11.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -71660,6 +74787,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_03",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_03",
+        "datetime": "2019-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_03/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_03.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_04",
       "geometry": {
         "coordinates": [
@@ -71819,6 +74999,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_07",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_07",
+        "datetime": "2019-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_07/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_08",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_08",
+        "datetime": "2019-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_08/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_09",
       "geometry": {
         "coordinates": [
@@ -71858,6 +75144,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_09/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        54.755859375,
+        24.32711564485334,
+        54.799804687493896,
+        24.367113562651248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              54.755859375,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.367113562651248
+            ],
+            [
+              54.799804687493896,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.32711564485334
+            ],
+            [
+              54.755859375,
+              24.367113562651248
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_10",
+        "title": "sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_10",
+        "datetime": "2019-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_10/sn7_train_labels_L15-1335E-1166N_5342_3524_13_2019_10.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -76801,6 +80140,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_04",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_04",
+        "datetime": "2018-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_04/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2018_05",
       "geometry": {
         "coordinates": [
@@ -77423,6 +80815,271 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_05/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_06",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_06",
+        "datetime": "2019-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_06/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_07",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_07",
+        "datetime": "2019-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_07/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_08",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_08",
+        "datetime": "2019-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_08/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_09",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_09",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_09",
+        "datetime": "2019-09-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_09/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        80.46386718749999,
+        16.467694748294804,
+        80.50776958464967,
+        16.509832826905836
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              80.46386718749999,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.509832826905836
+            ],
+            [
+              80.50776958464967,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.467694748294804
+            ],
+            [
+              80.46386718749999,
+              16.509832826905836
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_10",
+        "title": "sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_10",
+        "datetime": "2019-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_10/sn7_train_labels_L15-1481E-1119N_5927_3715_13_2019_10.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -79928,6 +83585,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_07",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_07",
+        "datetime": "2017-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_07/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_07.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_08",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_08",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_08",
+        "datetime": "2017-08-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_08/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_08.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_09",
       "geometry": {
         "coordinates": [
@@ -79967,6 +83730,112 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_09/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_10",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_10",
+        "datetime": "2017-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_10/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_10.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_11",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_11",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_11",
+        "datetime": "2017-11-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_11/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2017_11.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -80087,6 +83956,59 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_03",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_03",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_03",
+        "datetime": "2018-03-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_03/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_03.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_04",
       "geometry": {
         "coordinates": [
@@ -80179,6 +84101,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_05/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_06",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_06",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_06",
+        "datetime": "2018-06-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_06/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_06.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -80338,6 +84313,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_09/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_09.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_10",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_10",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_10",
+        "datetime": "2018-10-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_10/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2018_10.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
@@ -80617,6 +84645,112 @@
     },
     {
       "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_04",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_04",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_04",
+        "datetime": "2019-04-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_04/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_04.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_05",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_05",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_05",
+        "datetime": "2019-05-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_05/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_05.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_06",
       "geometry": {
         "coordinates": [
@@ -80656,6 +84790,59 @@
         "catalog_id": "spacenet7",
         "catalog_title": "Spacenet 7 Data & Labels",
         "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_06/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_06.json",
+        "asset_count": 1,
+        "asset_keys": [
+          "labels"
+        ]
+      },
+      "bbox": [
+        103.88671873562751,
+        30.48655083880261,
+        103.93066404812141,
+        30.524413266134342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_07",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              103.88671873562751,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.524413266134342
+            ],
+            [
+              103.93066404812141,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.48655083880261
+            ],
+            [
+              103.88671873562751,
+              30.524413266134342
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_07",
+        "title": "sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_07",
+        "datetime": "2019-07-01T00:00:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "sn7_train_labels",
+        "collection_title": "SpaceNet 7 Training Labels",
+        "catalog_id": "spacenet7",
+        "catalog_title": "Spacenet 7 Data & Labels",
+        "stac_href": "https://www.planet.com/data/stac/spacenet7/sn7_train_labels/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_07/sn7_train_labels_L15-1615E-1206N_6460_3366_13_2019_07.json",
         "asset_count": 1,
         "asset_keys": [
           "labels"
