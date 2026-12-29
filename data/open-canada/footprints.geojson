@@ -327730,60 +327730,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250221T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250221T0130",
-        "title": "20250221T0130",
-        "datetime": "2025-02-21T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250221T0130/20250221T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250221T0600",
       "geometry": {
         "coordinates": [
@@ -328160,60 +328106,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250223T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250223T0130",
-        "title": "20250223T0130",
-        "datetime": "2025-02-23T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250223T0130/20250223T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250223T0600",
       "geometry": {
         "coordinates": [
@@ -328375,60 +328267,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250224T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250224T0130",
-        "title": "20250224T0130",
-        "datetime": "2025-02-24T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250224T0130/20250224T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250224T0600",
       "geometry": {
         "coordinates": [
@@ -328586,60 +328424,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250225T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250225T0130",
-        "title": "20250225T0130",
-        "datetime": "2025-02-25T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250225T0130/20250225T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -328913,60 +328697,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250226T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250226T1330",
-        "title": "20250226T1330",
-        "datetime": "2025-02-26T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250226T1330/20250226T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250227T0000",
       "geometry": {
         "coordinates": [
@@ -329016,60 +328746,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250227T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250227T0130",
-        "title": "20250227T0130",
-        "datetime": "2025-02-27T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250227T0130/20250227T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -329450,6 +329126,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250301T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250301T1330",
+        "title": "20250301T1330",
+        "datetime": "2025-03-01T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250301T1330/20250301T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250302T0000",
       "geometry": {
         "coordinates": [
@@ -329503,60 +329233,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250302T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250302T0130",
-        "title": "20250302T0130",
-        "datetime": "2025-03-02T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250302T0130/20250302T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250302T0600",
       "geometry": {
         "coordinates": [
@@ -329600,6 +329276,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250302T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250302T1330",
+        "title": "20250302T1330",
+        "datetime": "2025-03-02T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250302T1330/20250302T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -329825,6 +329555,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250304T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250304T0130",
+        "title": "20250304T0130",
+        "datetime": "2025-03-04T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250304T0130/20250304T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250304T0600",
       "geometry": {
         "coordinates": [
@@ -329868,6 +329652,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250304T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250304T1330",
+        "title": "20250304T1330",
+        "datetime": "2025-03-04T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250304T1330/20250304T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -330039,6 +329877,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250306T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250306T0130",
+        "title": "20250306T0130",
+        "datetime": "2025-03-06T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250306T0130/20250306T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250306T0600",
       "geometry": {
         "coordinates": [
@@ -330082,6 +329974,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250306T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250306T1330",
+        "title": "20250306T1330",
+        "datetime": "2025-03-06T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250306T1330/20250306T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -330146,6 +330092,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250307T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250307T0130",
+        "title": "20250307T0130",
+        "datetime": "2025-03-07T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250307T0130/20250307T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250307T0600",
       "geometry": {
         "coordinates": [
@@ -330189,6 +330189,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250307T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250307T1330",
+        "title": "20250307T1330",
+        "datetime": "2025-03-07T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250307T1330/20250307T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -330521,6 +330575,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250310T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250310T0130",
+        "title": "20250310T0130",
+        "datetime": "2025-03-10T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250310T0130/20250310T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250310T0600",
       "geometry": {
         "coordinates": [
@@ -330682,6 +330790,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250311T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250311T1330",
+        "title": "20250311T1330",
+        "datetime": "2025-03-11T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250311T1330/20250311T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250312T0000",
       "geometry": {
         "coordinates": [
@@ -330731,6 +330893,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250312T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250312T0130",
+        "title": "20250312T0130",
+        "datetime": "2025-03-12T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250312T0130/20250312T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -330842,6 +331058,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250313T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250313T0130",
+        "title": "20250313T0130",
+        "datetime": "2025-03-13T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250313T0130/20250313T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250313T0600",
       "geometry": {
         "coordinates": [
@@ -330949,60 +331219,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250314T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250314T0130",
-        "title": "20250314T0130",
-        "datetime": "2025-03-14T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250314T0130/20250314T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250314T0600",
       "geometry": {
         "coordinates": [
@@ -331046,60 +331262,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250314T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250314T1330",
-        "title": "20250314T1330",
-        "datetime": "2025-03-14T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250314T1330/20250314T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -331160,60 +331322,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250315T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250315T0130",
-        "title": "20250315T0130",
-        "datetime": "2025-03-15T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250315T0130/20250315T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -331433,6 +331541,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250316T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250316T1330",
+        "title": "20250316T1330",
+        "datetime": "2025-03-16T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250316T1330/20250316T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250317T0000",
       "geometry": {
         "coordinates": [
@@ -331486,6 +331648,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250317T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250317T0130",
+        "title": "20250317T0130",
+        "datetime": "2025-03-17T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250317T0130/20250317T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250317T0600",
       "geometry": {
         "coordinates": [
@@ -331529,6 +331745,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250317T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250317T1330",
+        "title": "20250317T1330",
+        "datetime": "2025-03-17T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250317T1330/20250317T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -331916,6 +332186,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250319T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250319T1330",
+        "title": "20250319T1330",
+        "datetime": "2025-03-19T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250319T1330/20250319T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250320T0000",
       "geometry": {
         "coordinates": [
@@ -331965,60 +332289,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250320T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250320T0130",
-        "title": "20250320T0130",
-        "datetime": "2025-03-20T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250320T0130/20250320T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -332798,60 +333068,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250321T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250321T1330",
-        "title": "20250321T1330",
-        "datetime": "2025-03-21T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250321T1330/20250321T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250322T0000",
       "geometry": {
         "coordinates": [
@@ -332905,6 +333121,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250322T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250322T0130",
+        "title": "20250322T0130",
+        "datetime": "2025-03-22T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250322T0130/20250322T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250322T0600",
       "geometry": {
         "coordinates": [
@@ -332948,6 +333218,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250322T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250322T1330",
+        "title": "20250322T1330",
+        "datetime": "2025-03-22T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250322T1330/20250322T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -333055,6 +333379,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250323T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250323T1330",
+        "title": "20250323T1330",
+        "datetime": "2025-03-23T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250323T1330/20250323T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -333549,60 +333927,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250326T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250326T0130",
-        "title": "20250326T0130",
-        "datetime": "2025-03-26T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250326T0130/20250326T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250326T0600",
       "geometry": {
         "coordinates": [
@@ -333646,6 +333970,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250326T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250326T1330",
+        "title": "20250326T1330",
+        "datetime": "2025-03-26T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250326T1330/20250326T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -333818,6 +334196,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250327T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250327T1330",
+        "title": "20250327T1330",
+        "datetime": "2025-03-27T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250327T1330/20250327T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250328T0000",
       "geometry": {
         "coordinates": [
@@ -333867,60 +334299,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250328T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250328T0130",
-        "title": "20250328T0130",
-        "datetime": "2025-03-28T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250328T0130/20250328T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -334200,60 +334578,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250329T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250329T0130",
-        "title": "20250329T0130",
-        "datetime": "2025-03-29T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250329T0130/20250329T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250329T0600",
       "geometry": {
         "coordinates": [
@@ -334297,6 +334621,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250329T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250329T1330",
+        "title": "20250329T1330",
+        "datetime": "2025-03-29T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250329T1330/20250329T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -334468,60 +334846,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250331T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250331T0130",
-        "title": "20250331T0130",
-        "datetime": "2025-03-31T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250331T0130/20250331T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250331T0600",
       "geometry": {
         "coordinates": [
@@ -334565,60 +334889,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250331T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250331T1330",
-        "title": "20250331T1330",
-        "datetime": "2025-03-31T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250331T1330/20250331T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -335059,60 +335329,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250403T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250403T1330",
-        "title": "20250403T1330",
-        "datetime": "2025-04-03T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250403T1330/20250403T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250404T0000",
       "geometry": {
         "coordinates": [
@@ -335274,6 +335490,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250404T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250404T1330",
+        "title": "20250404T1330",
+        "datetime": "2025-04-04T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250404T1330/20250404T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250405T0000",
       "geometry": {
         "coordinates": [
@@ -335327,6 +335597,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250405T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250405T0130",
+        "title": "20250405T0130",
+        "datetime": "2025-04-05T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250405T0130/20250405T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250405T0600",
       "geometry": {
         "coordinates": [
@@ -335370,60 +335694,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250405T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250405T1330",
-        "title": "20250405T1330",
-        "datetime": "2025-04-05T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250405T1330/20250405T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -335756,60 +336026,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250408T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250408T0130",
-        "title": "20250408T0130",
-        "datetime": "2025-04-08T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250408T0130/20250408T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250408T0600",
       "geometry": {
         "coordinates": [
@@ -335917,6 +336133,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250409T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250409T0130",
+        "title": "20250409T0130",
+        "datetime": "2025-04-09T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250409T0130/20250409T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250409T0600",
       "geometry": {
         "coordinates": [
@@ -335960,60 +336230,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250409T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250409T1330",
-        "title": "20250409T1330",
-        "datetime": "2025-04-09T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250409T1330/20250409T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -336186,60 +336402,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250410T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250410T1330",
-        "title": "20250410T1330",
-        "datetime": "2025-04-10T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250410T1330/20250410T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250411T0000",
       "geometry": {
         "coordinates": [
@@ -336293,60 +336455,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250411T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250411T0130",
-        "title": "20250411T0130",
-        "datetime": "2025-04-11T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250411T0130/20250411T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250411T0600",
       "geometry": {
         "coordinates": [
@@ -336390,6 +336498,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250411T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250411T1330",
+        "title": "20250411T1330",
+        "datetime": "2025-04-11T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250411T1330/20250411T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -336562,60 +336724,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250412T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250412T1330",
-        "title": "20250412T1330",
-        "datetime": "2025-04-12T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250412T1330/20250412T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250413T0000",
       "geometry": {
         "coordinates": [
@@ -336669,60 +336777,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250413T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250413T0130",
-        "title": "20250413T0130",
-        "datetime": "2025-04-13T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250413T0130/20250413T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250413T0600",
       "geometry": {
         "coordinates": [
@@ -336766,60 +336820,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250413T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250413T1330",
-        "title": "20250413T1330",
-        "datetime": "2025-04-13T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250413T1330/20250413T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -336880,6 +336880,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250414T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250414T0130",
+        "title": "20250414T0130",
+        "datetime": "2025-04-14T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250414T0130/20250414T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -336991,60 +337045,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250415T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250415T0130",
-        "title": "20250415T0130",
-        "datetime": "2025-04-15T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250415T0130/20250415T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250415T0600",
       "geometry": {
         "coordinates": [
@@ -337088,6 +337088,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250415T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250415T1330",
+        "title": "20250415T1330",
+        "datetime": "2025-04-15T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250415T1330/20250415T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -337152,60 +337206,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250416T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250416T0130",
-        "title": "20250416T0130",
-        "datetime": "2025-04-16T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250416T0130/20250416T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250416T0600",
       "geometry": {
         "coordinates": [
@@ -337249,6 +337249,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250416T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250416T1330",
+        "title": "20250416T1330",
+        "datetime": "2025-04-16T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250416T1330/20250416T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -337421,6 +337475,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250417T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250417T1330",
+        "title": "20250417T1330",
+        "datetime": "2025-04-17T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250417T1330/20250417T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250418T0000",
       "geometry": {
         "coordinates": [
@@ -337470,6 +337578,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250418T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250418T0130",
+        "title": "20250418T0130",
+        "datetime": "2025-04-18T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250418T0130/20250418T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -337635,60 +337797,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250419T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250419T0130",
-        "title": "20250419T0130",
-        "datetime": "2025-04-19T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250419T0130/20250419T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250419T0600",
       "geometry": {
         "coordinates": [
@@ -337792,60 +337900,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250420T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250420T0130",
-        "title": "20250420T0130",
-        "datetime": "2025-04-20T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250420T0130/20250420T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -338065,6 +338119,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250421T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250421T1330",
+        "title": "20250421T1330",
+        "datetime": "2025-04-21T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250421T1330/20250421T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250422T0000",
       "geometry": {
         "coordinates": [
@@ -338118,60 +338226,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250422T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250422T0130",
-        "title": "20250422T0130",
-        "datetime": "2025-04-22T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250422T0130/20250422T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250422T0600",
       "geometry": {
         "coordinates": [
@@ -338215,60 +338269,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250422T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250422T1330",
-        "title": "20250422T1330",
-        "datetime": "2025-04-22T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250422T1330/20250422T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -338333,60 +338333,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250423T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250423T0130",
-        "title": "20250423T0130",
-        "datetime": "2025-04-23T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250423T0130/20250423T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250423T0600",
       "geometry": {
         "coordinates": [
@@ -338430,60 +338376,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250423T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250423T1330",
-        "title": "20250423T1330",
-        "datetime": "2025-04-23T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250423T1330/20250423T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -338544,6 +338436,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250424T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250424T0130",
+        "title": "20250424T0130",
+        "datetime": "2025-04-24T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250424T0130/20250424T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -338870,60 +338816,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250426T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250426T0130",
-        "title": "20250426T0130",
-        "datetime": "2025-04-26T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250426T0130/20250426T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250426T0600",
       "geometry": {
         "coordinates": [
@@ -339031,60 +338923,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250427T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250427T0130",
-        "title": "20250427T0130",
-        "datetime": "2025-04-27T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250427T0130/20250427T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250427T0600",
       "geometry": {
         "coordinates": [
@@ -339128,6 +338966,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250427T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250427T1330",
+        "title": "20250427T1330",
+        "datetime": "2025-04-27T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250427T1330/20250427T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -339246,6 +339138,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250428T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250428T1330",
+        "title": "20250428T1330",
+        "datetime": "2025-04-28T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250428T1330/20250428T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250429T0000",
       "geometry": {
         "coordinates": [
@@ -339299,6 +339245,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250429T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250429T0130",
+        "title": "20250429T0130",
+        "datetime": "2025-04-29T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250429T0130/20250429T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250429T0600",
       "geometry": {
         "coordinates": [
@@ -339342,60 +339342,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250429T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250429T1330",
-        "title": "20250429T1330",
-        "datetime": "2025-04-29T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250429T1330/20250429T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -339514,6 +339460,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250430T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250430T1330",
+        "title": "20250430T1330",
+        "datetime": "2025-04-30T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250430T1330/20250430T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250501T0000",
       "geometry": {
         "coordinates": [
@@ -339567,6 +339567,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250501T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250501T0130",
+        "title": "20250501T0130",
+        "datetime": "2025-05-01T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250501T0130/20250501T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250501T0600",
       "geometry": {
         "coordinates": [
@@ -339610,6 +339664,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250501T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250501T1330",
+        "title": "20250501T1330",
+        "datetime": "2025-05-01T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250501T1330/20250501T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -339674,6 +339782,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250502T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250502T0130",
+        "title": "20250502T0130",
+        "datetime": "2025-05-02T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250502T0130/20250502T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250502T0600",
       "geometry": {
         "coordinates": [
@@ -339717,60 +339879,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250502T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250502T1330",
-        "title": "20250502T1330",
-        "datetime": "2025-05-02T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250502T1330/20250502T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -340050,60 +340158,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250504T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250504T0130",
-        "title": "20250504T0130",
-        "datetime": "2025-05-04T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250504T0130/20250504T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250504T0600",
       "geometry": {
         "coordinates": [
@@ -340261,6 +340315,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250505T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250505T0130",
+        "title": "20250505T0130",
+        "datetime": "2025-05-05T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250505T0130/20250505T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -340534,6 +340642,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250506T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250506T1330",
+        "title": "20250506T1330",
+        "datetime": "2025-05-06T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250506T1330/20250506T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250507T0000",
       "geometry": {
         "coordinates": [
@@ -340583,60 +340745,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250507T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250507T0130",
-        "title": "20250507T0130",
-        "datetime": "2025-05-07T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250507T0130/20250507T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -340910,6 +341018,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250508T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250508T1330",
+        "title": "20250508T1330",
+        "datetime": "2025-05-08T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250508T1330/20250508T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250509T0000",
       "geometry": {
         "coordinates": [
@@ -340963,60 +341125,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250509T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250509T0130",
-        "title": "20250509T0130",
-        "datetime": "2025-05-09T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250509T0130/20250509T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250509T0600",
       "geometry": {
         "coordinates": [
@@ -341060,6 +341168,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250509T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250509T1330",
+        "title": "20250509T1330",
+        "datetime": "2025-05-09T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250509T1330/20250509T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -341120,6 +341282,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250510T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250510T0130",
+        "title": "20250510T0130",
+        "datetime": "2025-05-10T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250510T0130/20250510T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -341285,6 +341501,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250511T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250511T0130",
+        "title": "20250511T0130",
+        "datetime": "2025-05-11T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250511T0130/20250511T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250511T0600",
       "geometry": {
         "coordinates": [
@@ -341442,60 +341712,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250512T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250512T0130",
-        "title": "20250512T0130",
-        "datetime": "2025-05-12T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250512T0130/20250512T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -341661,6 +341877,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250513T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250513T0130",
+        "title": "20250513T0130",
+        "datetime": "2025-05-13T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250513T0130/20250513T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250513T0600",
       "geometry": {
         "coordinates": [
@@ -341822,60 +342092,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250514T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250514T0130",
-        "title": "20250514T0130",
-        "datetime": "2025-05-14T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250514T0130/20250514T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250514T0600",
       "geometry": {
         "coordinates": [
@@ -341919,6 +342135,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250514T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250514T1330",
+        "title": "20250514T1330",
+        "datetime": "2025-05-14T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250514T1330/20250514T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -341983,6 +342253,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250515T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250515T0130",
+        "title": "20250515T0130",
+        "datetime": "2025-05-15T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250515T0130/20250515T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250515T0600",
       "geometry": {
         "coordinates": [
@@ -342026,6 +342350,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250515T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250515T1330",
+        "title": "20250515T1330",
+        "datetime": "2025-05-15T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250515T1330/20250515T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -342251,6 +342629,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250517T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250517T0130",
+        "title": "20250517T0130",
+        "datetime": "2025-05-17T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250517T0130/20250517T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250517T0600",
       "geometry": {
         "coordinates": [
@@ -342412,6 +342844,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250518T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250518T0130",
+        "title": "20250518T0130",
+        "datetime": "2025-05-18T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250518T0130/20250518T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250518T0600",
       "geometry": {
         "coordinates": [
@@ -342455,6 +342941,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250518T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250518T1330",
+        "title": "20250518T1330",
+        "datetime": "2025-05-18T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250518T1330/20250518T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -342734,60 +343274,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250520T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250520T0130",
-        "title": "20250520T0130",
-        "datetime": "2025-05-20T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250520T0130/20250520T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250520T0600",
       "geometry": {
         "coordinates": [
@@ -342945,60 +343431,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250521T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250521T0130",
-        "title": "20250521T0130",
-        "datetime": "2025-05-21T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250521T0130/20250521T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -343917,6 +344349,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250525T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250525T1330",
+        "title": "20250525T1330",
+        "datetime": "2025-05-25T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250525T1330/20250525T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250526T0000",
       "geometry": {
         "coordinates": [
@@ -343970,6 +344456,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250526T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250526T0130",
+        "title": "20250526T0130",
+        "datetime": "2025-05-26T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250526T0130/20250526T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250526T0600",
       "geometry": {
         "coordinates": [
@@ -344013,6 +344553,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250526T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250526T1330",
+        "title": "20250526T1330",
+        "datetime": "2025-05-26T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250526T1330/20250526T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -344077,60 +344671,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250527T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250527T0130",
-        "title": "20250527T0130",
-        "datetime": "2025-05-27T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250527T0130/20250527T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250527T0600",
       "geometry": {
         "coordinates": [
@@ -344174,60 +344714,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250527T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250527T1330",
-        "title": "20250527T1330",
-        "datetime": "2025-05-27T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250527T1330/20250527T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -344507,60 +344993,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250529T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250529T0130",
-        "title": "20250529T0130",
-        "datetime": "2025-05-29T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250529T0130/20250529T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250529T0600",
       "geometry": {
         "coordinates": [
@@ -344668,60 +345100,6 @@
     },
     {
       "type": "Feature",
-      "id": "20250530T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250530T0130",
-        "title": "20250530T0130",
-        "datetime": "2025-05-30T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250530T0130/20250530T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
       "id": "20250530T0600",
       "geometry": {
         "coordinates": [
@@ -344825,60 +345203,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250531T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250531T0130",
-        "title": "20250531T0130",
-        "datetime": "2025-05-31T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250531T0130/20250531T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -345044,6 +345368,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250601T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250601T0130",
+        "title": "20250601T0130",
+        "datetime": "2025-06-01T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250601T0130/20250601T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250601T0600",
       "geometry": {
         "coordinates": [
@@ -345087,60 +345465,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250601T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250601T1330",
-        "title": "20250601T1330",
-        "datetime": "2025-06-01T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250601T1330/20250601T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -345201,60 +345525,6 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250602T0130",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250602T0130",
-        "title": "20250602T0130",
-        "datetime": "2025-06-02T01:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250602T0130/20250602T0130.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
       ]
     },
     {
@@ -345528,6 +345798,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250603T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250603T1330",
+        "title": "20250603T1330",
+        "datetime": "2025-06-03T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250603T1330/20250603T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250604T0000",
       "geometry": {
         "coordinates": [
@@ -345577,6 +345901,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250604T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250604T0130",
+        "title": "20250604T0130",
+        "datetime": "2025-06-04T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250604T0130/20250604T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -345684,6 +346062,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250605T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250605T0130",
+        "title": "20250605T0130",
+        "datetime": "2025-06-05T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250605T0130/20250605T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -345849,6 +346281,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250606T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250606T0130",
+        "title": "20250606T0130",
+        "datetime": "2025-06-06T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250606T0130/20250606T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250606T0600",
       "geometry": {
         "coordinates": [
@@ -345892,6 +346378,60 @@
         "asset_keys": [
           "qf",
           "swc"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250606T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250606T1330",
+        "title": "20250606T1330",
+        "datetime": "2025-06-06T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250606T1330/20250606T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
         ]
       },
       "bbox": [
@@ -346171,6 +346711,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250608T1330",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250608T1330",
+        "title": "20250608T1330",
+        "datetime": "2025-06-08T13:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250608T1330/20250608T1330.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250609T0000",
       "geometry": {
         "coordinates": [
@@ -346331,6 +346925,60 @@
     },
     {
       "type": "Feature",
+      "id": "20250610T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250610T0130",
+        "title": "20250610T0130",
+        "datetime": "2025-06-10T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250610T0130/20250610T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
+      ]
+    },
+    {
+      "type": "Feature",
       "id": "20250610T0600",
       "geometry": {
         "coordinates": [
@@ -346374,60 +347022,6 @@
         "asset_keys": [
           "qf",
           "swc"
-        ]
-      },
-      "bbox": [
-        -112.23911111112514,
-        57.105777777784915,
-        -111.66488888890285,
-        57.59111111111831
-      ]
-    },
-    {
-      "type": "Feature",
-      "id": "20250610T1330",
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.105777777784915
-            ],
-            [
-              -111.66488888890285,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.59111111111831
-            ],
-            [
-              -112.23911111112514,
-              57.105777777784915
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "id": "20250610T1330",
-        "title": "20250610T1330",
-        "datetime": "2025-06-10T13:30:00Z",
-        "start_datetime": null,
-        "end_datetime": null,
-        "collection": "lst",
-        "collection_title": "Land Surface Temperature",
-        "catalog_id": "open-canada",
-        "catalog_title": "Open Canada",
-        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250610T1330/20250610T1330.json",
-        "asset_count": 2,
-        "asset_keys": [
-          "lst",
-          "qf"
         ]
       },
       "bbox": [
@@ -346488,6 +347082,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250611T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250611T0130",
+        "title": "20250611T0130",
+        "datetime": "2025-06-11T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250611T0130/20250611T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
@@ -346649,6 +347297,60 @@
         57.46757096661965,
         -111.82994969465136,
         57.47547610495956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "20250612T0130",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.105777777784915
+            ],
+            [
+              -111.66488888890285,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.59111111111831
+            ],
+            [
+              -112.23911111112514,
+              57.105777777784915
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "id": "20250612T0130",
+        "title": "20250612T0130",
+        "datetime": "2025-06-12T01:30:00Z",
+        "start_datetime": null,
+        "end_datetime": null,
+        "collection": "lst",
+        "collection_title": "Land Surface Temperature",
+        "catalog_id": "open-canada",
+        "catalog_title": "Open Canada",
+        "stac_href": "https://www.planet.com/data/stac/open-canada/ft-mckay/lst/20250612T0130/20250612T0130.json",
+        "asset_count": 2,
+        "asset_keys": [
+          "lst",
+          "qf"
+        ]
+      },
+      "bbox": [
+        -112.23911111112514,
+        57.105777777784915,
+        -111.66488888890285,
+        57.59111111111831
       ]
     },
     {
